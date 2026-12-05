@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <!-- Sintaks ini digunakan untuk halaman responsif -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portofolio</title>
+    <!-- Sintaks ini digunakan untuk menghubungkan file CSS dengan file HTML -->
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body bgcolor="#F5A4C8">
+    <header class="main-header">
+        <div class="header-container">
+            <div class="brand">
+                <h1>XI TKJ 1</h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#AboutMe" style="color: #943ea5;">About Me</a></li>
+                    <li><a href="#Skill" style="color: #a647b9;">Skill</a></li>
+                    <li><a href="#Experience" style="color: #a647b9;">Experience</a></li>
+                    <li><a href="#Galery" style="color: #a647b9;">Galery</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <center>
+            <h1 style="color: rgb(105, 127, 228);">Welcome to My Portofolio</h1>
+            <p>Hallo, ini halaman portofolio PRINCESS</p>
+        </center>
+
+        <h3 id="AboutMe">A. Identitas</h3>
+        <table border="1" cellpadding="5" cellspacing="6">
+            <tr>
+                <th>Foto</th>
+                <td><img src="rahma.jpeg" alt="Foto Princess" width="200" height="250"></td>
+            </tr>
+            <tr>
+                <th>Nama</th>
+                <td>Eka Rahma</td>
+            </tr>
+            <tr>
+                <th>Alamat</th>
+                <td>JL. Raya Candi Sewu Baru</td>
+            </tr>
+            <tr>
+                <th>No.HP</th>
+                <td><a href="https://wa.me/12345678910" target="_blank" rel="noopener noreferrer">Chat Me</a></td>
+            </tr>
+            <tr>
+                <th>Siswa</th>
+                <td>SMK Negeri 1 Nglegok</td>
+            </tr>
+            <tr>
+                <th>Pengalaman</th>
+                <td>
+                    <ol>
+                        <li>Bersekolah di SMP Negeri 2 Nglegok</li>
+                        <li>Bersekolah di SMK Negeri 1 Nglegok</li>
+                        <li>Pernah menjadi OSIS di SMP</li>
+                    </ol>
+                </td>
+            </tr>
+        </table>
+
+        <h3>B. Saling Berkenalan</h3>
+        <form>
+            <label for="name">Nama:</label>
+            <input type="text" id="name" name="name"><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email"><br><br>
+
+            <label>Jenis Kelamin:</label>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Laki-laki</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Perempuan</label><br><br>
+
+            <label>Ciri khas:</label><br>
+            <input type="checkbox" id="friendly" name="criteria" value="friendly">
+            <label for="friendly">Ramah</label><br>
+            <input type="checkbox" id="cute" name="criteria" value="cute">
+            <label for="cute">Cakep</label><br><br>
+
+            <label for="message">Pesan:</label><br>
+            <textarea id="message" name="message" rows="4" cols="50"></textarea><br><br>
+
+            <input type="submit" value="continue">
+        </form>
+    </main>
+
+    <footer>
+        <hr style="width: 100%; border: 2px solid rgb(235, 235, 239);">
+        <p>&copy; 2026 Raraa. All rights reserved.</p>
+        <a href="https://www.instagram.com/pageaning.id" target="_blank" rel="noopener noreferrer">
+            <img src="IG.jpg" alt="Instagram" width="20" height="20">
+        </a>
+    </footer>
+</body>
+</html>
